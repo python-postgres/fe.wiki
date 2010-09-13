@@ -1,1 +1,3 @@
-Welcome to the py-postgresql wiki!
+Welcome to the py-postgresql wiki! http://python.projects.postgresql.org
+
+This is the documentation scratch-pad of the project. Many times, documentation will first be written here, and then converted to ReST for more formal publication on the main "site":http://python.projects.postgresql.org. Additionally, development related documents may exist here that will _never_ make it into the project's documentation directory
