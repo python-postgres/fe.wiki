@@ -1,4 +1,5 @@
-With the proliferation of PostgreSQL DB-API driver implementations, the question of why one should care comes up. Here's why you should care:
+With the proliferation of PostgreSQL DB-API driver implementations, the question "Why?" comes up.
+Here's why you should care:
 
  * Prepared statements.
  * Composite type support and arrays of composite types.
@@ -7,7 +8,7 @@ With the proliferation of PostgreSQL DB-API driver implementations, the question
  * Extended exception information including the query that ultimately caused the database error and on what connection.
  * Fast, structured, data loading interface. (clocked at ~7000 tuples/sec on a laptop; chances are, indexes will bottleneck it).
  * Natural COPY support. Works like regular cursors.
- * Transaction management interfaces (think "with db.xact(): ...").
+ * Transaction management/Savepoint Management interfaces (think "with db.xact(): ...").
  * Settings interface (db.settings["search_path"] = 'path1,path2').
  * Scrollable cursor support. Backwards fetches via read(i<0) and a seek() interface.
  * On-demand data streaming. postgresql.driver will never fetch the entire result set unless you *explicitly* request it.
