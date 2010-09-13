@@ -1,0 +1,10 @@
+An explicit Table interface has a number of advantages:
+
+ * Easy COPY interface.
+ * Easy advisory lock interface.
+ * Collections interfaces for DML operations (table.append, __setitem__, __getitem__)
+ * DDL dumping
+ * Meta data extraction
+ * DML ... RETURNING
+
+This is a bit high-level, but there are enough PG specific aspects that merit an implementation.
