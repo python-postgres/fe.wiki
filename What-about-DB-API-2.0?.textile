@@ -1,6 +1,4 @@
-There's a DB-API 2.0 module: postgresql.driver.dbapi20. While it strives for consistency with psycopg2, there are fundamental differences that make it difficult to do so. Often users may have to make changes in order to get both drivers working with the same code(Well, consistency not being particularly useful atm due to py-postgresql's 3.x status.)
-
-The "PG-API" interfaces are recommended for users that want to leverage PostgreSQL's features in a convenient manner--like prepared statements and savepoints.
+There's a DB-API 2.0 module("postgresql.driver.dbapi20"), but it's not recommended as it doesn't provide a convenient interface to the database.
 
 Also, from PEP-1:
 
@@ -10,4 +8,4 @@ Also, from PEP-1:
     community consensus or recommendation, so users and implementors are
     free to ignore Informational PEPs or follow their advice.
 
-PEP 249, DB-API 2.0, is informational. The DB-API 2.0 module exists in py-postgresql is due to its widespread acceptance by users and other driver authors.
+PEP 249, DB-API 2.0, is informational. Currently, the only reason the DB-API 2.0 module exists in py-postgresql is due to its widespread acceptance by users and other driver authors.
