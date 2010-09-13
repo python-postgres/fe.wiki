@@ -1,4 +1,4 @@
-There's a DB-API 2.0 module("postgresql.driver.dbapi20"), but it's not recommended as it doesn't provide a convenient interface to the database.
+There's a DB-API 2.0 module("postgresql.driver.dbapi20"), but "PG-API" is recommended for users that want to leverage PostgreSQL's features in a convenient manner--like prepared statements and savepoints.
 
 Also, from PEP-1:
 
