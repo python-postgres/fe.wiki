@@ -1,6 +1,7 @@
 With the proliferation of PostgreSQL DB-API driver implementations, the question "Why?" comes up.
 Here's why you should care:
 
+ * Pure Python first, optimizations when needed. It comes in handy.
  * Prepared statements.
  * Composite type support and arrays of composite types.
  * Real string objects from character data(unicode in 2.x).
