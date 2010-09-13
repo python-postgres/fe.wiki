@@ -10,7 +10,7 @@ Here's why you should care:
  * Natural COPY support. Works like regular cursors.
  * Transaction management/Savepoint Management interfaces (think "with db.xact(): ...").
  * Settings interface (db.settings["search_path"] = 'path1,path2').
- * Scrollable cursor support. Backwards fetches via read(i<0) and a seek() interface.
+ * Scrollable cursor support. Supports directions, read() and seek().
  * On-demand data streaming. postgresql.driver will never fetch the entire result set unless you *explicitly* request it.
  * Cluster management tools and unittest support for building a full test suite for your application.
  * DB-API 2.0 for those that want it.
