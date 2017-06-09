@@ -1,7 +1,7 @@
 With the proliferation of PostgreSQL DB-API driver implementations, the question "Why?" comes up.
 Here's why you should care:
 
- * Pure Python first; some optimizations are provided for improving tuple processing.
+ * Pure Python and designed for Python 3; some optimizations are provided for improving tuple processing.
  * Prepared statements.
  * Composite type support and arrays of composite types.
  * str()/unicode() objects from character data such as varchar and text.
