@@ -1,1 +1,0 @@
-Python and PostgreSQL will likely be the primary hammers in my toolchest for the next 20 years. I anticipate that my support of this project will be consistent with that time. -jwp 2009
