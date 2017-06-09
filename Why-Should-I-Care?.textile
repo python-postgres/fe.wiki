@@ -14,5 +14,3 @@ Here's why you should care:
  * Scrollable cursor support. Supports directions, read() and seek().
  * Cluster management tools and unittest support for building a full test suite for your application.
  * DB-API 2.0 for those that want it and for abstractions like sqlalchemy and sqlobject.
- * Numerous test cases for validating existing functionality.
- * Row objects supporting a mapping and a sequence interface. No need for "dictfetch". Ever. And yes, composite types are "Row objects" as well, so you get the same benefit there.
