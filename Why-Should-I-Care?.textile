@@ -2,7 +2,7 @@ With the proliferation of PostgreSQL DB-API driver implementations, the question
 Here's why you should care:
 
  * Pure Python and designed for Python 3; some optimizations are provided for improving tuple processing.
- * Prepared statements.
+ * Protocol level prepared statements with typed parameters.
  * Composite type support and arrays of composite types.
  * str()/unicode() objects from character data such as varchar and text.
  * Transparent bytea support with properly typed prepared statements.
