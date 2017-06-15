@@ -1,3 +1,1 @@
-Welcome to the "py-postgresql":http://python.projects.postgresql.org wiki!
-
-Mostly development related documents exist here.
+Welcome. The wiki primarily contains documentation that is subject to change; project information that is independent of the implementation itself.
