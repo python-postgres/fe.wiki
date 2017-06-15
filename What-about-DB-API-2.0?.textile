@@ -4,10 +4,10 @@ The "PG-API" interfaces are recommended for users that want to leverage PostgreS
 
 Also, from PEP-1:
 
-    An Informational PEP describes a Python design issue, or provides general
-    guidelines or information to the Python community, but does not propose a
-    new feature. Informational PEPs do not necessarily represent a Python
-    community consensus or recommendation, so users and implementors are
-    free to ignore Informational PEPs or follow their advice.
+bq. An Informational PEP describes a Python design issue, or provides general
+guidelines or information to the Python community, but does not propose a
+new feature. Informational PEPs do not necessarily represent a Python
+community consensus or recommendation, so users and implementors are
+free to ignore Informational PEPs or follow their advice.
 
 PEP 249, DB-API 2.0, is informational. The DB-API 2.0 module exists in py-postgresql is due to its widespread acceptance by users and other driver authors.
